@@ -1,0 +1,21 @@
+ graph = {}
+    all_nodes = set() 
+
+    with open(sys.argv[1], 'rt') as f:
+        f.readline() # skip first line
+        for line in f:
+            line = line.strip()
+
+            if not line or line.startswith('#'):
+                continue
+            s, d, w = line.split()
+            s = int(s)
+            d = int(d)
+            w = int(w)
+            
+            all_nodes.add(s)
+            all_nodes.add(d)
+            
+            if s not in graph:
+                graph[s] = {}
+            graph[s][d] = w

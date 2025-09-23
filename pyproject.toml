@@ -12,3 +12,6 @@ dependencies = []
 
 [project.scripts] 
 test-graphs = "test:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: graphs_elisamrio
+Version: 0.1.0
+Summary: A library implementing Dijkstra's algorithm and other graph utilities.
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+
+#Overview
+A Python library implementing Dijkstra's shortest path algorithm and other graph-related algorithms. This package provides efficient implementations for solving graph problems.
+
+#Installation
+This package can be installed directly from GitHub using pip:
+pip install git https://github.com/elisamrio/graphs_elisamrio.git

@@ -1,21 +1,14 @@
- graph = {}
-    all_nodes = set() 
+[build-system]
+requires = ["setuptools>=64.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
 
-    with open(sys.argv[1], 'rt') as f:
-        f.readline() # skip first line
-        for line in f:
-            line = line.strip()
+[project]
+name = "graphs_elisamrio" 
+version = "0.1.0"
+description = "A library implementing Dijkstra's algorithm and other graph utilities."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [] 
 
-            if not line or line.startswith('#'):
-                continue
-            s, d, w = line.split()
-            s = int(s)
-            d = int(d)
-            w = int(w)
-            
-            all_nodes.add(s)
-            all_nodes.add(d)
-            
-            if s not in graph:
-                graph[s] = {}
-            graph[s][d] = w
+[project.scripts] 
+test-graphs = "test:main"
